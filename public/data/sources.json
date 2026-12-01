@@ -1814,7 +1814,8 @@
       "url": "https://b005.ncnu.edu.tw/p/404-1045-7616.php?Lang=zh-tw",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_081650"
+        "Event_A15010000H_081650",
+        "Event_A15010000H_082066"
       ],
       "cities": [
         "南投縣"
@@ -1850,7 +1851,8 @@
       "url": "https://www.facebook.com/waipu.sldata",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_081670"
+        "Event_A15010000H_081670",
+        "Event_A15010000H_082123"
       ],
       "cities": [
         "臺中市"
@@ -1874,7 +1876,8 @@
       "url": "https://dapengbay2026.foxpro.com.tw/",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_081728"
+        "Event_A15010000H_081728",
+        "Event_A15010000H_081965"
       ],
       "cities": [
         "屏東縣"
@@ -3741,6 +3744,78 @@
       ],
       "cities": [
         "雲林縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-312",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=%E6%B5%A6%E6%8F%AA16%E6%96%B0%E5%89%B5%E5%B8%82%E9%9B%86",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_371020000A_004200"
+      ],
+      "cities": [
+        "金門縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-313",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E6%A1%83%E5%9C%92%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_376430000A_006685"
+      ],
+      "cities": [
+        "桃園市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-314",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E7%AC%AC17%E5%B1%86%E9%AB%98%E9%9B%84%E5%90%8C%E5%BF%97%E5%A4%A7%E9%81%8A%E8%A1%8C",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008249"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-315",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E6%A9%8B%E9%A0%AD%E7%B3%96%E8%97%9D%E6%96%87%E5%8C%96%E7%AF%80",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008250"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-316",
+      "url": "https://www.expopark.taipei/News_Content.aspx?n=91&s=4628&sms=9004",
+      "label": "臺北市政府產業發展局",
+      "eventIds": [
+        "review-expo-20261205"
+      ],
+      "cities": [
+        "臺北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-317",
+      "url": "https://www.banqiao.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=27074c86ac54215cf7fff1efed8cfa69&id=b6ef2e53ee690ce6",
+      "label": "屏東縣政府",
+      "eventIds": [
+        "review-pingtung-20261205"
+      ],
+      "cities": [
+        "屏東縣"
       ],
       "adapter": "announcement"
     }

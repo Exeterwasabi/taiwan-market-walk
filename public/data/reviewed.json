@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-28T10:40:12.973Z",
-  "scope": "2026-11-28/2026-11-29",
+  "checkedAt": "2026-12-01T10:40:40.960Z",
+  "scope": "2026-12-05/2026-12-06",
   "note": "人工核對公告中的場次，不代表現場查證；每日匯入不會自動延長場次或刷新人工查核時間。",
   "events": [
     {
@@ -2355,6 +2355,56 @@
       "evidence": "環保局2026/11/17公告明列115年11/29與場地；正文指定市集14時開始、19時結束，整體活動20:30結束不可套用。",
       "description": "環保局2026/11/17公告明列115年11/29與場地；正文指定市集14時開始、19時結束，整體活動20:30結束不可套用。",
       "checkedAt": "2026-11-28T10:40:12.973Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-expo-20261205",
+      "name": "臺北花博農民市集｜12/5–6",
+      "city": "臺北市",
+      "address": "臺北市花博公園圓山園區長廊廣場",
+      "type": "農夫市集",
+      "organizer": "臺北市政府產業發展局",
+      "source": "https://www.expopark.taipei/News_Content.aspx?n=91&s=4628&sms=9004",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "10:00–18:00"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "10:00–18:00"
+        }
+      ],
+      "evidence": "場館2026年第49週公告明列12/5–6長廊廣場10–18時，未依固定週期推算。",
+      "checkedAt": "2026-12-01T10:40:40.960Z",
+      "description": "場館2026年第49週公告明列12/5–6長廊廣場10–18時，未依固定週期推算。",
+      "images": [],
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-pingtung-20261205",
+      "name": "2026屏東南島文化節｜收穫一條街市集",
+      "city": "屏東縣",
+      "address": "屏東縣屏東市屏東縣民公園",
+      "type": "假日／特色市集",
+      "organizer": "屏東縣政府",
+      "source": "https://www.banqiao.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=27074c86ac54215cf7fff1efed8cfa69&id=b6ef2e53ee690ce6",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "12:00–21:00"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "12:00–21:00"
+        }
+      ],
+      "evidence": "板橋區公所轉發屏東縣政府招商公告，明列115年12/5–6每日12–21時在屏東縣民公園。11/9是報名截止非場次；活動不在板橋。",
+      "checkedAt": "2026-12-01T10:40:40.960Z",
+      "description": "板橋區公所轉發屏東縣政府招商公告，明列115年12/5–6每日12–21時在屏東縣民公園。11/9是報名截止非場次；活動不在板橋。",
+      "images": [],
       "verification": "announcement",
       "status": "EventScheduled"
     }
