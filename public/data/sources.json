@@ -3818,6 +3818,42 @@
         "屏東縣"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-318",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E5%8F%B0%E5%8D%97%E8%90%8C%E5%B8%82%E5%8A%9B",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_395000000A_008173"
+      ],
+      "cities": [
+        "臺南市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-319",
+      "url": "https://www.shlin.gov.tw/News_Content.aspx?n=40775&s=231936",
+      "label": "太魯閣國家公園管理處／秀林鄉公所",
+      "eventIds": [
+        "review-taroko-20261205"
+      ],
+      "cities": [
+        "花蓮縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-320",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/592248/",
+      "label": "金城鎮公所",
+      "eventIds": [
+        "review-kinmen-20261204"
+      ],
+      "cities": [
+        "金門縣"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
