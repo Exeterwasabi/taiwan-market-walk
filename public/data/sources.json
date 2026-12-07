@@ -1889,7 +1889,8 @@
       "url": "https://www.facebook.com/erv.festival/?locale=zh_TW",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_081869"
+        "Event_A15010000H_081869",
+        "Event_A15010000H_082107"
       ],
       "cities": [
         "花蓮縣"
@@ -1949,7 +1950,8 @@
       "url": "https://tsf.moe.edu.tw/",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_081899"
+        "Event_A15010000H_081899",
+        "Event_A15010000H_082129"
       ],
       "cities": [
         "基隆市"
@@ -3852,6 +3854,127 @@
       ],
       "cities": [
         "金門縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-321",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E6%96%B0%E5%8C%97%E6%B2%B9%E9%A3%AF%E7%AF%80",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_382000000A_004134"
+      ],
+      "cities": [
+        "新北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-322",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E6%9D%89%E6%9E%97%E7%93%9C%E7%93%9C%E7%AF%80",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008258"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-323",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E5%A4%A7%E5%AF%AE%E7%B4%85%E8%B1%86%E8%8A%B1%E7%94%B0%E5%AD%A3",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008259"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-324",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E8%A5%BF%E6%8B%89%E9%9B%85%E6%A3%AE%E6%B4%BB%E7%AF%80",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_082090"
+      ],
+      "cities": [
+        "臺南市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-325",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E5%B3%B6%E5%B6%BC%E7%94%9F%E6%B4%BB%E7%AF%80",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_082113"
+      ],
+      "cities": [
+        "基隆市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-326",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E4%B8%89%E7%BE%A9%E6%9C%A8%E9%9B%95%E8%97%9D%E8%A1%93%E7%AF%80%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_082121"
+      ],
+      "cities": [
+        "苗栗縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-327",
+      "url": "https://taiwan-ligro.com/",
+      "label": "台灣科藝文教協會",
+      "eventIds": [
+        "Event_A15010000H_504074"
+      ],
+      "cities": [
+        "嘉義縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-328",
+      "url": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6459?fid=9898",
+      "label": "臺東縣政府",
+      "eventIds": [
+        "review-herb-20261211"
+      ],
+      "cities": [
+        "臺東縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-329",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/591723",
+      "label": "金沙鎮公所",
+      "eventIds": [
+        "review-jinsha-20261212"
+      ],
+      "cities": [
+        "金門縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-330",
+      "url": "https://www.expopark.taipei/News_Content.aspx?n=91&s=4636&sms=9004",
+      "label": "博智顧問有限公司",
+      "eventIds": [
+        "review-german-20261211",
+        "review-power-20261211"
+      ],
+      "cities": [
+        "臺北市"
       ],
       "adapter": "announcement"
     }
