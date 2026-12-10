@@ -3977,6 +3977,31 @@
         "臺北市"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-331",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=%E7%AC%AC%E5%9B%9B%E5%B1%86%E3%80%8A%E5%9C%8B%E9%9A%9B2T%E7%B6%93%E5%85%B8%E8%80%81%E8%BB%8A%E5%98%89%E5%B9%B4%E8%8F%AF%E3%80%8B",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008276"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-332",
+      "url": "https://hualien.travel/zh-tw/event/1120/",
+      "label": "花蓮縣政府",
+      "eventIds": [
+        "review-guangfu-202612",
+        "review-fuli-202612"
+      ],
+      "cities": [
+        "花蓮縣"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
