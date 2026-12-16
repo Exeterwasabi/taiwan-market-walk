@@ -3062,7 +3062,8 @@
       "url": "https://circle-market.com/markets/13-20261031",
       "label": "圈圈市集",
       "eventIds": [
-        "review-circle-zhongyuan-20261107"
+        "review-circle-zhongyuan-20261107",
+        "review-circle-zhongyuan-20261219"
       ],
       "cities": [
         "桃園市"
@@ -4000,6 +4001,54 @@
       ],
       "cities": [
         "花蓮縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-333",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E9%96%83%E8%80%80%E6%96%B0%E5%8C%971314%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_382000000A_004147"
+      ],
+      "cities": [
+        "新北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-334",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%20%E6%A3%AE%E4%B9%8B%E9%9F%B3%E3%83%BB%E7%BE%8E%E5%B4%99%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%AD%A3",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_376550000A_001180"
+      ],
+      "cities": [
+        "花蓮縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-335",
+      "url": "https://circle-market.com/markets/market-20261219",
+      "label": "圈圈市集",
+      "eventIds": [
+        "review-circle-taihe-20261219"
+      ],
+      "cities": [
+        "新北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-336",
+      "url": "https://circle-market.com/markets/q-20261219",
+      "label": "圈圈市集",
+      "eventIds": [
+        "review-circle-hefa-20261219"
+      ],
+      "cities": [
+        "桃園市"
       ],
       "adapter": "announcement"
     }

@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-10T10:40:05.133Z",
-  "scope": "2026-12-12/2026-12-13",
+  "checkedAt": "2026-12-16T10:44:50.070Z",
+  "scope": "2026-12-19/2026-12-20",
   "note": "人工核對公告中的場次，不代表現場查證；每日匯入不會自動延長場次或刷新人工查核時間。",
   "events": [
     {
@@ -2628,6 +2628,73 @@
       "verification": "announcement",
       "status": "EventScheduled",
       "images": []
+    },
+    {
+      "id": "review-circle-zhongyuan-20261219",
+      "name": "圈圈市集｜中原文創園區13倉",
+      "city": "桃園市",
+      "address": "桃園市中壢區忠仁路33號",
+      "organizer": "圈圈市集",
+      "source": "https://circle-market.com/markets/13-20261031",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "12:00–18:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "12:00–18:00"
+        }
+      ],
+      "evidence": "主辦圈圈市集2026場次頁明列2026-12-19、2026-12-20、12:00–18:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。",
+      "description": "主辦圈圈市集2026場次頁明列2026-12-19、2026-12-20、12:00–18:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。",
+      "images": [],
+      "type": "假日／特色市集",
+      "checkedAt": "2026-12-16T10:44:50.070Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-circle-taihe-20261219",
+      "name": "映象太和聖誕市集",
+      "city": "新北市",
+      "address": "新北市中和區健康路220號（映象太和社區）",
+      "organizer": "圈圈市集",
+      "source": "https://circle-market.com/markets/market-20261219",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "15:00–21:00"
+        }
+      ],
+      "evidence": "主辦圈圈市集2026場次頁明列2026-12-19、15:00–21:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。社區場地，外來訪客入場條件請洽主辦，公告未明列。",
+      "description": "主辦圈圈市集2026場次頁明列2026-12-19、15:00–21:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。社區場地，外來訪客入場條件請洽主辦，公告未明列。",
+      "images": [],
+      "type": "假日／特色市集",
+      "checkedAt": "2026-12-16T10:44:50.070Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-circle-hefa-20261219",
+      "name": "和發大境聖誕市集",
+      "city": "桃園市",
+      "address": "桃園市龜山區長慶三街41號至79號（社區中庭兩側）",
+      "organizer": "圈圈市集",
+      "source": "https://circle-market.com/markets/q-20261219",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "13:00–20:00"
+        }
+      ],
+      "evidence": "主辦圈圈市集2026場次頁明列2026-12-19、13:00–20:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。社區場地，外來訪客入場條件請洽主辦，公告未明列。",
+      "description": "主辦圈圈市集2026場次頁明列2026-12-19、13:00–20:00及地址，僅收公告逐日場次，不以整段展期或招募截止日推算。社區場地，外來訪客入場條件請洽主辦，公告未明列。",
+      "images": [],
+      "type": "假日／特色市集",
+      "checkedAt": "2026-12-16T10:44:50.070Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
     }
   ]
 }
