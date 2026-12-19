@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T10:44:50.070Z",
+  "checkedAt": "2026-12-19T10:42:47.390Z",
   "scope": "2026-12-19/2026-12-20",
   "note": "人工核對公告中的場次，不代表現場查證；每日匯入不會自動延長場次或刷新人工查核時間。",
   "events": [
@@ -2693,6 +2693,52 @@
       "images": [],
       "type": "假日／特色市集",
       "checkedAt": "2026-12-16T10:44:50.070Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-penghu-20261219",
+      "name": "2026叮叮噹～歡樂迎聖誕耶誕市集",
+      "city": "澎湖縣",
+      "address": "澎湖縣馬公市新店路197號（福朋喜來登酒店1樓戶外木棧道）",
+      "organizer": "澎湖福朋喜來登酒店",
+      "source": "https://www.fourpoints-penghu.com/news_content1107.html",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "18:00–21:00"
+        }
+      ],
+      "evidence": "酒店主辦公告明列2026/12/18、19每日18–21時及1樓戶外木棧道；本次僅收未過期12/19，不把12/24–27餐飲活動或刮獎時間當成市集。",
+      "type": "假日／特色市集",
+      "description": "酒店主辦公告明列2026/12/18、19每日18–21時及1樓戶外木棧道；本次僅收未過期12/19，不把12/24–27餐飲活動或刮獎時間當成市集。",
+      "images": [],
+      "checkedAt": "2026-12-19T10:42:47.390Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-tainan-austronesian-20261219",
+      "name": "2026臺南南島文化節｜南島市集",
+      "city": "臺南市",
+      "address": "臺南市安平區安億路公有停車場",
+      "organizer": "臺南市政府原住民族事務委員會",
+      "source": "https://www.twtainan.net/zh-tw/event/activitydetail/8099/",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "15:00–20:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00–20:00"
+        }
+      ],
+      "evidence": "市府旅遊網明列12/19、20南島市集與安億路公有停車場；勞工局轉知公告s=8841351列115年12/19–20 15–20時，市府12/19開幕新聞s=8852470再次確認。10/24–25原訂場次已延期，使用新日期。",
+      "type": "假日／特色市集",
+      "description": "市府旅遊網明列12/19、20南島市集與安億路公有停車場；勞工局轉知公告s=8841351列115年12/19–20 15–20時，市府12/19開幕新聞s=8852470再次確認。10/24–25原訂場次已延期，使用新日期。",
+      "images": [],
+      "checkedAt": "2026-12-19T10:42:47.390Z",
       "verification": "announcement",
       "status": "EventScheduled"
     }

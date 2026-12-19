@@ -4051,6 +4051,78 @@
         "桃園市"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-337",
+      "url": "https://www.facebook.com/penghunsa",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_082366"
+      ],
+      "cities": [
+        "澎湖縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-338",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2026%E6%9A%A8%E5%A4%A7%E6%AB%BB%E8%8A%B1%E5%AD%A3",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_081650"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-339",
+      "url": "https://www.dbnsa.gov.tw/",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_081728"
+      ],
+      "cities": [
+        "屏東縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-340",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E6%9A%A8%E5%A4%A7%E6%AB%BB%E8%8A%B1%E5%AD%A3",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_082066"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-341",
+      "url": "https://www.fourpoints-penghu.com/news_content1107.html",
+      "label": "澎湖福朋喜來登酒店",
+      "eventIds": [
+        "review-penghu-20261219"
+      ],
+      "cities": [
+        "澎湖縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-342",
+      "url": "https://www.twtainan.net/zh-tw/event/activitydetail/8099/",
+      "label": "臺南市政府原住民族事務委員會",
+      "eventIds": [
+        "review-tainan-austronesian-20261219"
+      ],
+      "cities": [
+        "臺南市"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
