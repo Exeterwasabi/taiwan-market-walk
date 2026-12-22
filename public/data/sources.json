@@ -4123,6 +4123,54 @@
         "臺南市"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-343",
+      "url": "https://circle-market.com/markets/market-20261226",
+      "label": "圈圈市集",
+      "eventIds": [
+        "review-circle-guanghua-20261226"
+      ],
+      "cities": [
+        "臺北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-344",
+      "url": "https://circle-market.com/markets/15-20261227",
+      "label": "圈圈市集／新埔鎮田新里與15社區",
+      "eventIds": [
+        "review-circle-xinpu-20261227"
+      ],
+      "cities": [
+        "新竹縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-345",
+      "url": "https://ezgo.ardswc.gov.tw/zh-tw/event/5620/",
+      "label": "桃園市政府農業局",
+      "eventIds": [
+        "review-taoyuan-strawberry-20261225"
+      ],
+      "cities": [
+        "桃園市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-346",
+      "url": "https://www.accupass.com/event/2611250613431452313698",
+      "label": "農業部農村發展及水土保持署花蓮分署／釀造好日文化有限公司",
+      "eventIds": [
+        "review-hualien-ruralparty-20261226"
+      ],
+      "cities": [
+        "花蓮縣"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
