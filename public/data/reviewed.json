@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T13:48:14.176Z",
+  "checkedAt": "2026-12-25T13:50:24.171Z",
   "scope": "2026-12-26/2026-12-27",
   "note": "人工核對公告中的場次，不代表現場查證；每日匯入不會自動延長場次或刷新人工查核時間。",
   "events": [
@@ -2835,6 +2835,77 @@
       "description": "執行單位活動頁明列2026/12/26 10:30–16:00、大農大富及展售區農創市集；不把12/21–24住宿優惠或12/25車票兌換條件當成市集日期。體驗需另行報名，請依主辦公告。",
       "images": [],
       "checkedAt": "2026-12-22T13:48:14.176Z",
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-kaohsiung-merry-20261226",
+      "name": "2026高雄聖誕生活節｜Merry買你的市集",
+      "city": "高雄市",
+      "address": "高雄市中央公園",
+      "organizer": "高雄市政府經濟發展局／文化局",
+      "source": "https://www.kaohsiung-christmas-party.tw/merry_market.html",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "14:30–21:30"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:30–21:30"
+        }
+      ],
+      "evidence": "主辦官網明列2026/12/19–24及26–27共8天，週末14:30–21:30、中央公園。僅加入未過期26–27，12/25不屬本市集，不能套用燈區展期。",
+      "type": "假日／特色市集",
+      "description": "主辦官網明列2026/12/19–24及26–27共8天，週末14:30–21:30、中央公園。僅加入未過期26–27，12/25不屬本市集，不能套用燈區展期。",
+      "checkedAt": "2026-12-25T13:50:24.171Z",
+      "images": [],
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-pingtung-king-20261225",
+      "name": "王船文化館二週年館慶｜日王市集",
+      "city": "屏東縣",
+      "address": "屏東縣東港鎮王船文化館戶外",
+      "organizer": "屏東縣政府文化處／王船文化館",
+      "source": "https://www.pthg.gov.tw/News_Content.aspx?n=EC690F93E81FF22D&s=B5E9ECA9907F1B77&sms=90586F8A7E5F4397",
+      "sessions": [
+        {
+          "date": "2026-12-25",
+          "time": "11:00–18:00"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "11:00–18:00"
+        }
+      ],
+      "evidence": "縣府115/12/19文化處新聞明列12/25–26二週年館慶，館慶期間11–18時戶外日王市集；不用特展展期或商品兌換日期推算場次。",
+      "type": "假日／特色市集",
+      "description": "縣府115/12/19文化處新聞明列12/25–26二週年館慶，館慶期間11–18時戶外日王市集；不用特展展期或商品兌換日期推算場次。",
+      "checkedAt": "2026-12-25T13:50:24.171Z",
+      "images": [],
+      "verification": "announcement",
+      "status": "EventScheduled"
+    },
+    {
+      "id": "review-pingtung-reuse-20261226",
+      "name": "屏東職人町｜綠色永續不插電二手市集耶誕場",
+      "city": "屏東縣",
+      "address": "屏東縣屏東市屏東職人町中庭",
+      "organizer": "屏東縣政府勞動暨青年發展處",
+      "source": "https://www.pthg.gov.tw/News_Content.aspx?n=EC690F93E81FF22D&s=C7BC93FAD94F0285&sms=90586F8A7E5F4397",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "14:00–19:00"
+        }
+      ],
+      "evidence": "縣府115/12/7公告明列12/12、26下午2–7時職人町中庭，26日為耶誕場，自由入場；僅加入未過期26日。",
+      "type": "假日／特色市集",
+      "description": "縣府115/12/7公告明列12/12、26下午2–7時職人町中庭，26日為耶誕場，自由入場；僅加入未過期26日。",
+      "checkedAt": "2026-12-25T13:50:24.171Z",
+      "images": [],
       "verification": "announcement",
       "status": "EventScheduled"
     }

@@ -4171,6 +4171,42 @@
         "花蓮縣"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-347",
+      "url": "https://www.kaohsiung-christmas-party.tw/merry_market.html",
+      "label": "高雄市政府經濟發展局／文化局",
+      "eventIds": [
+        "review-kaohsiung-merry-20261226"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-348",
+      "url": "https://www.pthg.gov.tw/News_Content.aspx?n=EC690F93E81FF22D&s=B5E9ECA9907F1B77&sms=90586F8A7E5F4397",
+      "label": "屏東縣政府文化處／王船文化館",
+      "eventIds": [
+        "review-pingtung-king-20261225"
+      ],
+      "cities": [
+        "屏東縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-349",
+      "url": "https://www.pthg.gov.tw/News_Content.aspx?n=EC690F93E81FF22D&s=C7BC93FAD94F0285&sms=90586F8A7E5F4397",
+      "label": "屏東縣政府勞動暨青年發展處",
+      "eventIds": [
+        "review-pingtung-reuse-20261226"
+      ],
+      "cities": [
+        "屏東縣"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
