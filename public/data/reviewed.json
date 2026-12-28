@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-25T13:50:24.171Z",
-  "scope": "2026-12-26/2026-12-27",
+  "checkedAt": "2026-12-28T13:50:22.418Z",
+  "scope": "2027-01-02/2027-01-03",
   "note": "人工核對公告中的場次，不代表現場查證；每日匯入不會自動延長場次或刷新人工查核時間。",
   "events": [
     {
@@ -2908,6 +2908,89 @@
       "images": [],
       "verification": "announcement",
       "status": "EventScheduled"
+    },
+    {
+      "id": "review-zy-202701",
+      "name": "初日拾光市集",
+      "city": "桃園市",
+      "address": "桃園市中壢區忠仁路33號（中原文創園區13倉）",
+      "source": "https://circle-market.com/markets/central-plains-new-year-market-2027",
+      "organizer": "圈圈市集",
+      "type": "假日／特色市集",
+      "description": "圈圈市集逐日列出2027年1月1、2、3日中原13倉，每日12–18時。",
+      "evidence": "圈圈市集逐日列出2027年1月1、2、3日中原13倉，每日12–18時。",
+      "images": [],
+      "checkedAt": "2026-12-28T13:50:22.418Z",
+      "status": "EventScheduled",
+      "verification": "announcement",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "12:00–18:00"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "12:00–18:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "12:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "review-linkou-202701",
+      "name": "2027 新春好運市集｜竹城日和",
+      "city": "新北市",
+      "address": "新北市林口區南勢四街122號（竹城日和社區）",
+      "source": "https://circle-market.com/markets/market-20261220",
+      "organizer": "圈圈市集",
+      "type": "假日／特色市集",
+      "description": "主辦內文明列2027年1月3日13–20時竹城日和社區。攤位已額滿，非住戶入場資格請先洽主辦。",
+      "evidence": "主辦內文明列2027年1月3日13–20時竹城日和社區。攤位已額滿，非住戶入場資格請先洽主辦。",
+      "images": [],
+      "checkedAt": "2026-12-28T13:50:22.418Z",
+      "status": "EventScheduled",
+      "verification": "announcement",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "13:00–20:00"
+        }
+      ]
+    },
+    {
+      "id": "review-dy-202701",
+      "name": "好年逛逛風車生活市集",
+      "city": "臺南市",
+      "address": "臺南市柳營區德元埤荷蘭村",
+      "source": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852307&sms=9748",
+      "organizer": "德元埤荷蘭村",
+      "type": "假日／特色市集",
+      "description": "臺南市府另列德元埤市集時段，2026年12月31日15–22時，2027年1月1、2日13–20時，3日13–18時。",
+      "evidence": "臺南市府另列德元埤市集時段，2026年12月31日15–22時，2027年1月1、2日13–20時，3日13–18時。",
+      "images": [],
+      "checkedAt": "2026-12-28T13:50:22.418Z",
+      "status": "EventScheduled",
+      "verification": "announcement",
+      "sessions": [
+        {
+          "date": "2026-12-31",
+          "time": "15:00–22:00"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "13:00–20:00"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "13:00–20:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:00–18:00"
+        }
+      ]
     }
   ]
 }

@@ -4207,6 +4207,42 @@
         "屏東縣"
       ],
       "adapter": "announcement"
+    },
+    {
+      "id": "source-350",
+      "url": "https://circle-market.com/markets/central-plains-new-year-market-2027",
+      "label": "圈圈市集",
+      "eventIds": [
+        "review-zy-202701"
+      ],
+      "cities": [
+        "桃園市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-351",
+      "url": "https://circle-market.com/markets/market-20261220",
+      "label": "圈圈市集",
+      "eventIds": [
+        "review-linkou-202701"
+      ],
+      "cities": [
+        "新北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-352",
+      "url": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852307&sms=9748",
+      "label": "德元埤荷蘭村",
+      "eventIds": [
+        "review-dy-202701"
+      ],
+      "cities": [
+        "臺南市"
+      ],
+      "adapter": "announcement"
     }
   ]
 }
