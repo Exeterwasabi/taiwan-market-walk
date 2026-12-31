@@ -4093,7 +4093,8 @@
       "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E6%9A%A8%E5%A4%A7%E6%AB%BB%E8%8A%B1%E5%AD%A3",
       "label": "交通部觀光署",
       "eventIds": [
-        "Event_A15010000H_082066"
+        "Event_A15010000H_082066",
+        "Event_A15010000H_081650"
       ],
       "cities": [
         "南投縣"
@@ -4241,6 +4242,102 @@
       ],
       "cities": [
         "臺南市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-353",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E9%9B%84%E5%97%A8%E8%B6%B4",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_397000000A_008255"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-354",
+      "url": "https://www.sunmoonlake.gov.tw/Events/Activitys?a=24&id=7",
+      "label": "交通部觀光署",
+      "eventIds": [
+        "Event_A15010000H_081725"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-355",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%20%E6%97%A5%E6%9C%88%E6%BD%AD%E6%AB%BB%E8%8A%B1%E5%AD%A3",
+      "label": "交通部觀光署日月潭國家風景區管理處",
+      "eventIds": [
+        "Event_A15010600H_000001"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-356",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%20%E6%97%A5%E6%9C%88%E6%BD%AD%E6%98%9F%E5%85%89%E8%9E%A2%E7%81%AB%E5%AD%A3",
+      "label": "交通部觀光署日月潭國家風景區管理處",
+      "eventIds": [
+        "Event_A15010600H_000004"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-357",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%20%E6%97%A5%E6%9C%88%E6%BD%AD%E8%8A%B1%E7%81%AB%E9%9F%B3%E6%A8%82%E5%98%89%E5%B9%B4%E8%8F%AF",
+      "label": "交通部觀光署日月潭國家風景區管理處",
+      "eventIds": [
+        "Event_A15010600H_000007"
+      ],
+      "cities": [
+        "南投縣"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-358",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel?Keyword=2027%E5%85%AD%E9%BE%9C%E5%AF%B6%E4%BE%86%E4%B8%8D%E8%80%81%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83",
+      "label": "來源未提供",
+      "eventIds": [
+        "Event_A15010900H_005724"
+      ],
+      "cities": [
+        "高雄市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-359",
+      "url": "https://expofarmersmarket.taipei/weekly-theme-info.php?id=395&page=1",
+      "label": "臺北市政府產業發展局",
+      "eventIds": [
+        "review-expo-20270102"
+      ],
+      "cities": [
+        "臺北市"
+      ],
+      "adapter": "announcement"
+    },
+    {
+      "id": "source-360",
+      "url": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f?lang=zh",
+      "label": "兜文創",
+      "eventIds": [
+        "review-wwy-20270102"
+      ],
+      "cities": [
+        "高雄市"
       ],
       "adapter": "announcement"
     }
